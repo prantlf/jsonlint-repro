@@ -10,6 +10,6 @@
   "author": "Svante Bengtson <svante.bengtson@zmartagroup.com>",
   "license": "UNLICENSED",
   "dependencies": {
-    "@prantlf/jsonlint": "^14.0.2"
+    "@prantlf/jsonlint": "^17.0.0"
   }
 }
